@@ -18,8 +18,8 @@ export default class AsteroidService{
         const diameterM = result.asteroid_diameter_mm / 1000;
         return new Asteroid(
             result.asteroid_name,
-            diameterM * 0.9,
             diameterM * 1.1,
+            diameterM * 0.9,
             result.asteroid_esperrillos,
             '#'
             )
